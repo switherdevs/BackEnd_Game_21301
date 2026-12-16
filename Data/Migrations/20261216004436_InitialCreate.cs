@@ -21,7 +21,7 @@ namespace Gam106Shop.Data.Migrations
                 {
                     ItemId = table.Column<int>(type: "int", nullable: false)
                         .Annotation("MySql:ValueGenerationStrategy", MySqlValueGenerationStrategy.IdentityColumn),
-                    ItemName = table.Column<string>(type: "nvarchar(50)", maxLength: 50, nullable: false, collation: "utf8mb4_0900_ai_ci"),
+                    ItemName = table.Column<string>(type: "nvarchar(50)", maxLength: 50, nullable: false, collation: "utf8mb3_general_ci"),
                     Type = table.Column<string>(type: "varchar(10)", maxLength: 10, nullable: false)
                         .Annotation("MySql:CharSet", "utf8mb4"),
                     Price = table.Column<int>(type: "int", nullable: false),

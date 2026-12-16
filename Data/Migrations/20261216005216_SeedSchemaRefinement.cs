@@ -16,7 +16,7 @@ namespace Gam106Shop.Data.Migrations
                 type: "nvarchar(50)",
                 maxLength: 50,
                 nullable: false,
-                collation: "utf8mb4_0900_ai_ci",
+                collation: "utf8mb3_general_ci",
                 oldClrType: typeof(string),
                 oldType: "nvarchar(50)",
                 oldMaxLength: 50);
@@ -34,7 +34,7 @@ namespace Gam106Shop.Data.Migrations
                 oldClrType: typeof(string),
                 oldType: "nvarchar(50)",
                 oldMaxLength: 50,
-                oldCollation: "utf8mb4_0900_ai_ci");
+                oldCollation: "utf8mb3_general_ci");
         }
     }
 }

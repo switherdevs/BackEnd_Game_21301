@@ -18,7 +18,7 @@ public sealed class ShopDbContext(DbContextOptions<ShopDbContext> options) : DbC
             e.Property(x => x.PlayerId).ValueGeneratedOnAdd();
             e.Property(x => x.Username).HasColumnType("varchar(20)").UseCollation("utf8mb4_0900_ai_ci");
             e.HasIndex(x => x.Username).IsUnique();
-            e.Property(x => x.DisplayName).HasColumnType("nvarchar(50)").UseCollation("utf8mb4_0900_ai_ci");
+            e.Property(x => x.DisplayName).HasColumnType("nvarchar(50)").UseCollation("utf8mb3_general_ci");
             e.Property(x => x.PasswordHash).HasColumnType("varchar(255)");
             e.Property(x => x.Role).HasColumnType("varchar(10)");
             e.Property(x => x.TokenVersion).HasDefaultValue(1);
@@ -27,7 +27,7 @@ public sealed class ShopDbContext(DbContextOptions<ShopDbContext> options) : DbC
         {
             e.ToTable("Item"); e.HasKey(x => x.ItemId);
             e.Property(x => x.ItemId).ValueGeneratedOnAdd();
-            e.Property(x => x.ItemName).HasColumnType("nvarchar(50)").UseCollation("utf8mb4_0900_ai_ci");
+            e.Property(x => x.ItemName).HasColumnType("nvarchar(50)").UseCollation("utf8mb3_general_ci");
             e.HasIndex(x => x.ItemName).IsUnique();
             e.Property(x => x.Type).HasColumnType("varchar(10)");
         });
